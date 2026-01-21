@@ -23,7 +23,7 @@ A real-time chat application built with Laravel 12, Vue 3, Inertia.js, and Pushe
 
 ```bash
 git clone <repository-url>
-cd chat-app
+cd chatapp-with-pusher
 ```
 
 ### 2. Install PHP dependencies
